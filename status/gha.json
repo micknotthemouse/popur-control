@@ -3,20 +3,20 @@
  "src": "gha",
  "since": 1792561171,
  "run": {
-  "t": 1796980097,
-  "ok": 1796980097,
-  "n": 1550,
+  "t": 1797043101,
+  "ok": 1797043101,
+  "n": 1551,
   "fails": 0,
   "err": null
  },
  "devices": {
   "ac77d808f1ba": {
-   "pt": 1796980097,
+   "pt": 1797043101,
    "last": {
-    "t": 1796980097,
-    "pv": 1796925511,
-    "w": 1,
-    "lw": 96,
+    "t": 1797043101,
+    "pv": 1796980097,
+    "w": 2,
+    "lw": 97,
     "r": 1,
     "bf": 0,
     "on": 1,
@@ -74,11 +74,11 @@
   ],
   "small": {
    "isonline": 1,
-   "lastworknum": 96,
+   "lastworknum": 97,
    "rubbish": 1,
    "run": 0,
    "switch": 0,
-   "worknum": 1
+   "worknum": 2
   },
   "logins": {},
   "loginOk": true,
